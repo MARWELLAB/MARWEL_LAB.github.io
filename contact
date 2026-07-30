@@ -1,0 +1,13 @@
+<div class="contact-form">
+  <h3 style="font-family:var(--font-head);color:var(--navy);margin-bottom:1.2rem;">
+    Send a Message
+  </h3>
+
+  <p style="color: var(--mid-gray); margin-bottom: 1.5rem;">
+    Click the button below to send us a message.
+  </p>
+
+  <a href="YOUR_GOOGLE_FORM_LINK" target="_blank" class="btn">
+    Send Message
+  </a>
+</div>
